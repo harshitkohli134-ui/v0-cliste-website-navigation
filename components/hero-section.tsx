@@ -34,7 +34,7 @@ export function HeroSection() {
         {/* Badge */}
         <div className="inline-flex items-center px-4 py-2 rounded-full bg-white/10 backdrop-blur-md border border-white/20 text-white text-sm font-medium mb-8 mt-12 animate-fade-in-badge">
           <span className="w-2 h-2 bg-white/60 rounded-full mr-2 animate-pulse"></span>
-          IoT & Embedded Systems Integration
+          IoT & Embedded Systems Solutions
         </div>
 
         {/* Main Heading */}
@@ -48,8 +48,8 @@ export function HeroSection() {
 
         {/* Subheading */}
         <p className="text-base sm:text-xl md:text-2xl text-white text-balance max-w-sm sm:max-w-3xl mx-auto mb-8 sm:mb-12 leading-relaxed px-4 sm:px-0 animate-fade-in-subheading font-light">
-          We integrate hardware-based data collection with software-based processing and response. From sensors and
-          devices to intelligent apps, dashboards, and AI decision-making.
+          Complete IoT solutions from sensor integration to cloud platforms. We connect physical devices with
+          intelligent software for real-world impact.
         </p>
 
         {/* CTA Buttons */}
@@ -58,7 +58,7 @@ export function HeroSection() {
             size="lg"
             className="bg-white text-black rounded-full px-8 py-4 text-lg font-medium transition-all duration-300 hover:bg-gray-50 hover:scale-105 hover:shadow-lg group cursor-pointer relative overflow-hidden"
           >
-            Start Automating
+            Get Started
             <ArrowRight />
           </Button>
 
@@ -68,7 +68,7 @@ export function HeroSection() {
             className="rounded-full px-8 py-4 text-lg font-medium border-border hover:bg-accent transition-all duration-200 hover:scale-105 group bg-transparent cursor-pointer"
           >
             <Play />
-            Watch Demo
+            View Projects
           </Button>
         </div>
 

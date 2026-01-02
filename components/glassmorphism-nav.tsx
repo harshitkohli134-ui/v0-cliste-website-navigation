@@ -6,10 +6,10 @@ import Image from "next/image"
 import Link from "next/link"
 
 const navigation = [
-  { name: "IoT Solutions", href: "#features" },
-  { name: "Embedded Systems", href: "#ai-team" },
-  { name: "Integration", href: "#testimonials" },
-  { name: "About", href: "/about" },
+  { name: "Solutions", href: "#features" },
+  { name: "Our Team", href: "#ai-team" },
+  { name: "Process", href: "#testimonials" },
+  { name: "Contact", href: "#contact" },
 ]
 
 export function GlassmorphismNav() {
