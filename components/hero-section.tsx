@@ -1,5 +1,4 @@
 import { Button } from "@/components/ui/button"
-import RotatingText from "./RotatingText"
 
 const ArrowRight = () => (
   <svg
@@ -40,29 +39,17 @@ export function HeroSection() {
 
         {/* Main Heading */}
         <h1 className="text-3xl sm:text-4xl md:text-6xl lg:text-7xl font-bold text-balance mb-6 animate-fade-in-heading">
-          <span className="text-foreground">Transform your</span>
+          <span className="text-foreground">Bridging</span>
           <br />
           <span className="inline-flex items-center justify-center flex-wrap gap-2 mt-4 sm:mt-6 md:mt-8">
-            <span className="text-foreground">Hardware</span>
-            <RotatingText
-              texts={["Innovation", "Integration", "Connectivity", "Automation", "Performance"]}
-              mainClassName="px-2 sm:px-2 md:px-3 bg-white text-black overflow-hidden py-1 sm:py-1 md:py-2 justify-center rounded-lg shadow-lg"
-              staggerFrom={"last"}
-              initial={{ y: "100%" }}
-              animate={{ y: 0 }}
-              exit={{ y: "-120%" }}
-              staggerDuration={0.025}
-              splitLevelClassName="overflow-hidden pb-1 sm:pb-1 md:pb-1"
-              transition={{ type: "spring", damping: 30, stiffness: 400 }}
-              rotationInterval={2000}
-            />
+            <span className="text-foreground">Hardware & Software</span>
           </span>
         </h1>
 
         {/* Subheading */}
         <p className="text-base sm:text-xl md:text-2xl text-white text-balance max-w-sm sm:max-w-3xl mx-auto mb-8 sm:mb-12 leading-relaxed px-4 sm:px-0 animate-fade-in-subheading font-light">
-          Tech-Ardpi32 builds custom IoT solutions, embedded systems, and firmware that seamlessly integrate hardware
-          with powerful software. From concept to deployment.
+          We integrate hardware-based data collection with software-based processing and response. From sensors and
+          devices to intelligent apps, dashboards, and AI decision-making.
         </p>
 
         {/* CTA Buttons */}

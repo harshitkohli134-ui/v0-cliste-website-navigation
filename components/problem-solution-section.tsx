@@ -75,14 +75,15 @@ export function ProblemSolutionSection() {
         >
           <div className="inline-flex items-center px-4 py-2 rounded-full bg-white/10 backdrop-blur-md border border-white/20 text-white text-sm font-medium mb-6">
             <span className="w-2 h-2 bg-red-400 rounded-full mr-2 animate-pulse"></span>
-            The Challenge Every Hardware Startup Faces
+            The Hardware-Software Integration Gap
           </div>
           <h2 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold text-white text-balance mb-4 sm:mb-6">
-            <span className="text-red-400">80%</span> of IoT Projects Fail at Integration
+            Software <span className="text-red-400">OR</span> Hardware <span className="text-red-400">≠</span> Complete
+            Solution
           </h2>
           <p className="text-base sm:text-lg md:text-xl text-white/70 max-w-3xl mx-auto font-light leading-relaxed">
-            While you focus on hardware, seamless firmware and software integration becomes the bottleneck. Here's how
-            we solve it.
+            Many real-world problems cannot be solved using only software or only hardware. There's a critical gap
+            between physical-world data and intelligent digital decision-making.
           </p>
         </div>
 
@@ -99,14 +100,14 @@ export function ProblemSolutionSection() {
                 <div className="p-2 rounded-lg bg-red-500/20">
                   <AlertTriangle />
                 </div>
-                <h3 className="text-xl sm:text-2xl font-bold text-red-400">The Reality</h3>
+                <h3 className="text-xl sm:text-2xl font-bold text-red-400">The Problem</h3>
               </div>
 
               {/* Key Stat */}
               <div className="bg-red-500/10 backdrop-blur-sm border border-red-500/20 rounded-xl p-4 sm:p-6 mb-6">
-                <div className="text-3xl sm:text-4xl font-bold text-red-400 mb-2">6-12 Months</div>
+                <div className="text-3xl sm:text-4xl font-bold text-red-400 mb-2">Disconnected</div>
                 <p className="text-white/80 text-sm sm:text-base">
-                  Average delay for hardware-software integration, costing startups critical time-to-market
+                  Physical sensors and devices can't communicate with intelligent software systems
                 </p>
               </div>
 
@@ -115,19 +116,19 @@ export function ProblemSolutionSection() {
                 <div className="flex items-start gap-3">
                   <div className="w-2 h-2 bg-red-400 rounded-full mt-2 flex-shrink-0"></div>
                   <p className="text-white/70 text-sm sm:text-base">
-                    Firmware bugs discovered late in development cycle
+                    Sensors collect data but can't process or act on it intelligently
                   </p>
                 </div>
                 <div className="flex items-start gap-3">
                   <div className="w-2 h-2 bg-red-400 rounded-full mt-2 flex-shrink-0"></div>
                   <p className="text-white/70 text-sm sm:text-base">
-                    Software team doesn't understand hardware constraints
+                    Software dashboards lack real-time physical-world inputs
                   </p>
                 </div>
                 <div className="flex items-start gap-3">
                   <div className="w-2 h-2 bg-red-400 rounded-full mt-2 flex-shrink-0"></div>
                   <p className="text-white/70 text-sm sm:text-base">
-                    Cloud integration and data pipelines become afterthoughts
+                    AI and automation remain disconnected from hardware devices
                   </p>
                 </div>
               </div>
@@ -146,9 +147,9 @@ export function ProblemSolutionSection() {
 
               {/* Key Stat */}
               <div className="bg-green-500/10 backdrop-blur-sm border border-green-500/20 rounded-xl p-4 sm:p-6 mb-6">
-                <div className="text-3xl sm:text-4xl font-bold text-green-400 mb-2">End-to-End</div>
+                <div className="text-3xl sm:text-4xl font-bold text-green-400 mb-2">Bridging the Gap</div>
                 <p className="text-white/80 text-sm sm:text-base">
-                  Complete integration from embedded firmware to cloud backend, all under one roof
+                  Seamless integration from sensors to cloud, enabling intelligent responses
                 </p>
               </div>
 
@@ -157,19 +158,19 @@ export function ProblemSolutionSection() {
                 <div className="flex items-start gap-3">
                   <CheckCircle />
                   <p className="text-white/70 text-sm sm:text-base">
-                    Custom firmware optimized for your hardware platform
+                    Hardware-based data collection with embedded firmware
                   </p>
                 </div>
                 <div className="flex items-start gap-3">
                   <CheckCircle />
                   <p className="text-white/70 text-sm sm:text-base">
-                    Seamless frontend and backend software integration
+                    Software-based processing, AI, and intelligent decision-making
                   </p>
                 </div>
                 <div className="flex items-start gap-3">
                   <CheckCircle />
                   <p className="text-white/70 text-sm sm:text-base">
-                    IoT protocols, cloud connectivity, and data analytics
+                    Complete integration: sensors → apps → dashboards → automation
                   </p>
                 </div>
               </div>
