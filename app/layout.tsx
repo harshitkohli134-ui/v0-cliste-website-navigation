@@ -20,9 +20,9 @@ const caveat = Caveat({
 })
 
 export const metadata: Metadata = {
-  title: "Cliste - AI Automation for Enterprise",
+  title: "Tech-Ardpi32 Innovation Private Limited - IoT & Embedded Systems",
   description:
-    "Transform your business with intelligent AI automation solutions. Empower your organization to operate at the speed of thought.",
+    "Bridge the gap between physical-world data and intelligent digital decision-making. Hardware-software integration for IoT, embedded systems, and firmware solutions.",
   generator: "v0.app",
 }
 

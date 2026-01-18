@@ -47,10 +47,9 @@ const footerLinks: FooterSection[] = [
   {
     label: "Social Links",
     links: [
-      { title: "LinkedIn", href: "#", icon: LinkedinIcon },
-      { title: "GitHub", href: "#", icon: GithubIcon },
-      { title: "Youtube", href: "#", icon: YoutubeIcon },
-      { title: "Instagram", href: "#", icon: InstagramIcon },
+      { title: "LinkedIn", href: "https://www.linkedin.com/in/harshit-kohli-2bab42388/", icon: LinkedinIcon },
+      { title: "GitHub", href: "https://github.com/harshitkohli134-ui", icon: GithubIcon },
+      { title: "Email", href: "mailto:harshitkohli134@gmail.com" },
     ],
   },
 ]
@@ -63,17 +62,22 @@ export function Footer() {
       <div className="grid w-full gap-8 xl:grid-cols-3 xl:gap-8">
         <AnimatedContainer className="space-y-4">
           <Image
-            src="/images/tech-ardpi32-logo.jpeg"
-            alt="Tech-Ardpi32"
+            src="/tech-ardpi32-full-logo.png"
+            alt="Tech-Ardpi32 Innovation Private Limited"
             width={64}
             height={64}
-            className="size-16 rounded-lg"
+            className="size-16"
           />
           <p className="text-muted-foreground text-sm max-w-xs">
-            Founded by Harshit Kohli. Building the future of IoT and embedded systems.
+            Tech-Ardpi32 Innovation Private Limited. Founded by Harshit Kohli. Bridging hardware and software for IoT innovation.
           </p>
+          <div className="flex flex-col space-y-2 mt-4">
+            <a href="mailto:harshitkohli134@gmail.com" className="text-muted-foreground hover:text-foreground text-sm transition-colors duration-200">
+              harshitkohli134@gmail.com
+            </a>
+          </div>
           <div className="text-muted-foreground mt-8 text-sm md:mt-0 md:block hidden">
-            <p>© {new Date().getFullYear()} Tech-Ardpi32. All rights reserved.</p>
+            <p>© {new Date().getFullYear()} Tech-Ardpi32 Innovation Private Limited. All rights reserved.</p>
           </div>
         </AnimatedContainer>
 
@@ -102,7 +106,7 @@ export function Footer() {
       </div>
 
       <div className="md:hidden mt-8 text-center space-y-2">
-        <p className="text-muted-foreground text-sm">© {new Date().getFullYear()} Tech-Ardpi32. All rights reserved.</p>
+        <p className="text-muted-foreground text-sm">© {new Date().getFullYear()} Tech-Ardpi32 Innovation Private Limited. All rights reserved.</p>
         <p className="text-muted-foreground text-xs">Founded by Harshit Kohli</p>
       </div>
     </footer>

@@ -12,6 +12,11 @@ const navigation = [
   { name: "Contact", href: "#contact" },
 ]
 
+const authLinks = [
+  { name: "Login", href: "/login" },
+  { name: "Sign Up", href: "/signup" },
+]
+
 export function GlassmorphismNav() {
   const [isOpen, setIsOpen] = useState(false)
   const [isVisible, setIsVisible] = useState(true)
@@ -121,11 +126,11 @@ export function GlassmorphismNav() {
               >
                 <div className="w-10 h-10 md:w-12 md:h-12 flex items-center justify-center">
                   <Image
-                    src="/images/tech-ardpi32-logo.jpeg"
-                    alt="Tech-Ardpi32"
+                    src="/tech-ardpi32-full-logo.png"
+                    alt="Tech-Ardpi32 Innovation Private Limited"
                     width={48}
                     height={48}
-                    className="w-full h-full object-contain rounded-lg"
+                    className="w-full h-full object-contain"
                   />
                 </div>
               </Link>
@@ -153,15 +158,21 @@ export function GlassmorphismNav() {
                 )}
               </div>
 
-              {/* Desktop CTA Button */}
-              <div className="hidden md:block">
-                <button
-                  className="relative bg-white hover:bg-gray-50 text-black font-medium px-6 py-2 rounded-full flex items-center transition-all duration-300 hover:scale-105 hover:shadow-lg cursor-pointer group"
-                  onClick={() => scrollToSection("#contact")}
+              {/* Desktop Auth Buttons */}
+              <div className="hidden md:flex items-center space-x-3">
+                <Link
+                  href="/login"
+                  className="text-white/80 hover:text-white font-medium px-4 py-2 rounded-full transition-all duration-200"
                 >
-                  <span className="mr-2">Get Started</span>
+                  Login
+                </Link>
+                <Link
+                  href="/signup"
+                  className="relative bg-white hover:bg-gray-50 text-black font-medium px-6 py-2 rounded-full flex items-center transition-all duration-300 hover:scale-105 hover:shadow-lg cursor-pointer group"
+                >
+                  <span className="mr-2">Sign Up</span>
                   <ArrowRight size={16} className="transition-transform duration-300 group-hover:translate-x-1" />
-                </button>
+                </Link>
               </div>
 
               {/* Mobile Menu Button */}
@@ -237,18 +248,33 @@ export function GlassmorphismNav() {
                   ),
                 )}
                 <div className="h-px bg-white/10 my-2" />
-                <button
+                {authLinks.map((item, index) => (
+                  <Link
+                    key={item.name}
+                    href={item.href}
+                    className={`text-white/80 hover:text-white hover:bg-white/10 rounded-lg px-3 py-3 text-left transition-all duration-300 font-medium cursor-pointer transform hover:scale-[1.02] hover:translate-x-1 ${
+                      isOpen ? "animate-mobile-menu-item" : ""
+                    }`}
+                    style={{
+                      animationDelay: isOpen ? `${navigation.length * 80 + 100 + index * 80}ms` : "0ms",
+                    }}
+                    onClick={() => setIsOpen(false)}
+                  >
+                    {item.name}
+                  </Link>
+                ))}
+                <Link
+                  href="/signup"
                   className={`relative bg-white hover:bg-gray-50 text-black font-medium px-6 py-3 rounded-full flex items-center transition-all duration-300 hover:scale-105 hover:shadow-lg cursor-pointer group transform ${
                     isOpen ? "animate-mobile-menu-item" : ""
                   }`}
                   style={{
-                    animationDelay: isOpen ? `${navigation.length * 80 + 150}ms` : "0ms",
+                    animationDelay: isOpen ? `${(navigation.length + authLinks.length) * 80 + 150}ms` : "0ms",
                   }}
-                  onClick={() => scrollToSection("#contact")}
                 >
-                  <span className="mr-2">Get Started</span>
+                  <span className="mr-2">Sign Up</span>
                   <ArrowRight size={16} className="transition-transform duration-300 group-hover:translate-x-1" />
-                </button>
+                </Link>
               </div>
             </div>
           </div>
